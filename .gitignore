@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.venv/
+*.pyc
+uv.lock
+.env
+__pycache__/
+.venv/
+.txt
